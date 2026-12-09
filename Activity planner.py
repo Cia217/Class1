@@ -1,0 +1,44 @@
+print("HOLIDAY ACTIVITY PLANNER")
+
+print("Pick your holiday type")
+print("1 - Beach holiday")
+print("2 - Mountaon holiday")
+choice= int (input("Enter 1 or 2:"))
+print(choice)
+
+if choice== 1:
+    print("Pick your beach activity")
+    print("1 - Swimming")
+    print("2 - Build a sand castle")
+
+    beach_activity=int (input("Enter 1 or 2:"))
+    if beach_activity == 1:
+        print("You picked  : Swimming")
+        print("Best time   : Morning")
+        print("Remember    : Carry sunscreen and water")
+    else:
+        print("You picked  : Sandcastle Building")
+        print("Best time   : Evening")
+        print("Remember    : Carry a bucket and spade")
+ 
+elif choice == 2:
+    print("Pick your mountain activity")
+    print("  1 - Hiking")
+    print("  2 - Camping")
+    print()
+ 
+    mountain_activity = int(input("Enter 1 or 2: "))
+    print()
+ 
+    if mountain_activity == 1:
+        print("You picked  : Hiking")
+        print("Best for    : Exploring trails")
+        print("Remember    : Wear comfortable shoes")
+    else:
+        print("You picked  : Camping")
+        print("Best for    : Staying close to nature")
+        print("Remember    : Carry a tent and flashlight")
+ 
+else:
+    print("That was not a valid choice.")
+    print("Please enter 1 for Beach Holiday or 2 for Mountain Holiday.")
